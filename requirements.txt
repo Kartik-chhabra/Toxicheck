@@ -1,9 +1,9 @@
-streamlit - Web development
-pandas - data processing
-numpy - Numerical Operations
-scikit-learn - Machine Learning and TF-IDF (term frequency - Inverse document frequency)
-joblib - Model Loading
-matplotlib - Visualizations
-seaborn - Visualizations
-plotly - interactive analytics
-openpyxl - Excel file Support
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+seaborn
+plotly
+openpyxl
